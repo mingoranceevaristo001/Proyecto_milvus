@@ -1,14 +1,14 @@
 {
   "FLAT": {
     "recall_at_5": 0.9,
-    "latencia_media_busqueda_ms": 9.958,
-    "tiempo_creacion_indice_y_carga_segundos": 0.576,
+    "latencia_media_busqueda_ms": 9.156,
+    "tiempo_creacion_indice_y_carga_segundos": 0.582,
     "parametros": {}
   },
   "HNSW": {
     "recall_at_5": 0.9,
-    "latencia_media_busqueda_ms": 9.726,
-    "tiempo_creacion_indice_y_carga_segundos": 0.567,
+    "latencia_media_busqueda_ms": 8.655,
+    "tiempo_creacion_indice_y_carga_segundos": 0.555,
     "parametros": {
       "M": 16,
       "efConstruction": 100

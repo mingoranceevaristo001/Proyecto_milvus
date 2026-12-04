@@ -3,6 +3,8 @@ import json
 import time
 import argparse
 import statistics
+from datetime import datetime, timezone
+from uuid import uuid4
 
 from sentence_transformers import SentenceTransformer
 from pymilvus import MilvusClient
@@ -12,6 +14,8 @@ DB = ROOT / "data" / "milvus_demo.db"
 DATA = ROOT / "data" / "apuntes_240.json"
 TESTS = ROOT / "data" / "consultas.json"
 COLLECTION = "apuntes_ciclo"
+QUERY_HISTORY_COLLECTION = "historial_consultas"
+EMBEDDING_DIMENSION = 384
 MODEL_NAME = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
 
 
@@ -23,6 +27,76 @@ def encode(model, texts):
     return model.encode(texts, normalize_embeddings=True).astype("float32")
 
 
+def unique_results(results, limit):
+    unique = []
+    seen_texts = set()
+
+    for result in results:
+        text = " ".join(result.get("entity", {}).get("text", "").split()).casefold()
+        if text and text in seen_texts:
+            continue
+        if text:
+            seen_texts.add(text)
+        unique.append(result)
+        if len(unique) == limit:
+            break
+
+    return unique
+
+
+def save_interactive_queries(output, queries):
+    output.parent.mkdir(parents=True, exist_ok=True)
+    report = load_json(output) if output.exists() else {}
+    report["consultas_interactivas"] = queries
+    output.write_text(
+        json.dumps(report, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+
+
+def ensure_query_history_collection(client):
+    if not client.has_collection(collection_name=QUERY_HISTORY_COLLECTION):
+        client.create_collection(
+            collection_name=QUERY_HISTORY_COLLECTION,
+            dimension=EMBEDDING_DIMENSION,
+            id_type="string",
+            max_length=128,
+            metric_type="COSINE",
+        )
+
+
+def save_query_record(
+    client,
+    model,
+    query,
+    top5_ids,
+    latency_ms,
+    source,
+    expected_id=None,
+    hit=None,
+):
+    record_id = uuid4().hex
+    record = {
+        "id": record_id,
+        "vector": encode(model, [query])[0].tolist(),
+        "query": query,
+        "top5_ids": top5_ids,
+        "latency_ms": latency_ms,
+        "source": source,
+        "timestamp_utc": datetime.now(timezone.utc).isoformat(),
+    }
+    if expected_id is not None:
+        record["expected_id"] = expected_id
+    if hit is not None:
+        record["hit"] = hit
+
+    client.insert(
+        collection_name=QUERY_HISTORY_COLLECTION,
+        data=[record],
+    )
+    return record_id
+
+
 def search(client, model, query, k=5, category=None):
     vector = encode(model, [query])[0].tolist()
     kwargs = {}
@@ -30,7 +104,10 @@ def search(client, model, query, k=5, category=None):
         safe = category.replace("\\", "\\\\").replace("'", "\\'")
         kwargs["filter"] = f"category == '{safe}'"
 
-    return client.search(
+    if k <= 0:
+        return []
+
+    results = client.search(
         collection_name=COLLECTION,
         data=[vector],
         anns_field="vector",
@@ -39,6 +116,7 @@ def search(client, model, query, k=5, category=None):
         output_fields=["title", "text", "category", "author", "date"],
         **kwargs,
     )[0]
+    return unique_results(results, k)
 
 
 def evaluate(client, model):
@@ -63,6 +141,16 @@ def evaluate(client, model):
             "hit": found,
             "latency_ms": round(elapsed, 3),
         })
+        save_query_record(
+            client,
+            model,
+            test["query"],
+            ids,
+            round(elapsed, 3),
+            "evaluacion",
+            expected_id=test["expected_id"],
+            hit=found,
+        )
 
     return {
         "recall_at_5": round(sum(hits) / len(hits), 4) if hits else 0.0,
@@ -148,7 +236,7 @@ def main():
             print("Creando colección...")
             client.create_collection(
                 collection_name=COLLECTION,
-                dimension=384,
+                dimension=EMBEDDING_DIMENSION,
                 id_type="string",
                 max_length=128,
                 metric_type="COSINE",
@@ -183,9 +271,13 @@ def main():
         print("Cargando la colección en Milvus...")
         client.load_collection(collection_name=COLLECTION)
         print("Colección cargada correctamente.")
+        ensure_query_history_collection(client)
 
         if args.crud:
             crud_demo(client, model)
+
+        output = ROOT / "resultados" / "evaluacion.json"
+        interactive_queries = []
 
         while True:
             query = input("\nConsulta (o 'salir'): ").strip()
@@ -194,7 +286,24 @@ def main():
             if not query:
                 continue
 
+            start = time.perf_counter()
             results = search(client, model, query, 5, args.category)
+            elapsed = (time.perf_counter() - start) * 1000
+            interactive_queries.append({
+                "query": query,
+                "top5_ids": [result["id"] for result in results],
+                "latency_ms": round(elapsed, 3),
+            })
+            save_query_record(
+                client,
+                model,
+                query,
+                interactive_queries[-1]["top5_ids"],
+                round(elapsed, 3),
+                "interactiva",
+            )
+            save_interactive_queries(output, interactive_queries)
+
             if not results:
                 print("No se han encontrado resultados.")
                 continue
@@ -222,8 +331,7 @@ def main():
             "Incluye generación de embeddings e inserción; "
             "null si se abrió una colección ya existente."
         )
-
-        output = ROOT / "resultados" / "evaluacion.json"
+        report["consultas_interactivas"] = interactive_queries
         output.parent.mkdir(parents=True, exist_ok=True)
         output.write_text(
             json.dumps(report, ensure_ascii=False, indent=2),
