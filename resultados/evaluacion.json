@@ -1,0 +1,140 @@
+{
+  "recall_at_5": 0.9,
+  "precision_at_5": 0.18,
+  "latencia_media_ms": 30.852,
+  "consultas": [
+    {
+      "query": "¿Qué es una base de datos vectorial y para qué sirve?",
+      "expected_id": "doc_001",
+      "top5_ids": [
+        "doc_016",
+        "doc_056",
+        "doc_136",
+        "doc_176",
+        "doc_216"
+      ],
+      "hit": false,
+      "latency_ms": 47.763
+    },
+    {
+      "query": "¿En qué se diferencia buscar por significado de buscar palabras exactas?",
+      "expected_id": "doc_002",
+      "top5_ids": [
+        "doc_002",
+        "doc_074",
+        "doc_154",
+        "doc_194",
+        "doc_234"
+      ],
+      "hit": true,
+      "latency_ms": 31.647
+    },
+    {
+      "query": "¿Qué vectores numéricos codifican el significado de frases?",
+      "expected_id": "doc_003",
+      "top5_ids": [
+        "doc_003",
+        "doc_002",
+        "doc_001",
+        "doc_090",
+        "doc_130"
+      ],
+      "hit": true,
+      "latency_ms": 24.113
+    },
+    {
+      "query": "¿Qué compara la similitud coseno entre dos embeddings?",
+      "expected_id": "doc_004",
+      "top5_ids": [
+        "doc_004",
+        "doc_001",
+        "doc_002",
+        "doc_003",
+        "doc_070"
+      ],
+      "hit": true,
+      "latency_ms": 27.501
+    },
+    {
+      "query": "Explica el grafo jerárquico para encontrar vecinos próximos.",
+      "expected_id": "doc_005",
+      "top5_ids": [
+        "doc_005",
+        "doc_004",
+        "doc_099",
+        "doc_139",
+        "doc_179"
+      ],
+      "hit": true,
+      "latency_ms": 38.581
+    },
+    {
+      "query": "¿Qué índice revisa todos los vectores y da resultado exacto?",
+      "expected_id": "doc_006",
+      "top5_ids": [
+        "doc_006",
+        "doc_004",
+        "doc_005",
+        "doc_007",
+        "doc_217"
+      ],
+      "hit": true,
+      "latency_ms": 18.598
+    },
+    {
+      "query": "Limitar una búsqueda semántica a una categoría con atributos.",
+      "expected_id": "doc_007",
+      "top5_ids": [
+        "doc_007",
+        "doc_002",
+        "doc_113",
+        "doc_153",
+        "doc_233"
+      ],
+      "hit": true,
+      "latency_ms": 23.897
+    },
+    {
+      "query": "¿Cómo conservar una colección local después de cerrar el programa?",
+      "expected_id": "doc_008",
+      "top5_ids": [
+        "doc_008",
+        "doc_030",
+        "doc_070",
+        "doc_150",
+        "doc_230"
+      ],
+      "hit": true,
+      "latency_ms": 21.209
+    },
+    {
+      "query": "¿Qué operaciones sirven para modificar o quitar registros?",
+      "expected_id": "doc_009",
+      "top5_ids": [
+        "doc_009",
+        "doc_100",
+        "doc_140",
+        "doc_180",
+        "doc_220"
+      ],
+      "hit": true,
+      "latency_ms": 48.017
+    },
+    {
+      "query": "¿Cómo funciona la generación aumentada por recuperación?",
+      "expected_id": "doc_010",
+      "top5_ids": [
+        "doc_010",
+        "doc_028",
+        "doc_068",
+        "doc_108",
+        "doc_228"
+      ],
+      "hit": true,
+      "latency_ms": 27.191
+    }
+  ],
+  "nota": "La evaluación usa un documento relevante esperado por consulta. Recall@5 indica si ese documento aparece en los cinco primeros. Precision@5 se calcula como documentos esperados recuperados / total de posiciones evaluadas.",
+  "tiempo_indexacion_segundos": null,
+  "nota_indexacion": "Incluye generación de embeddings e inserción; null si se abrió una colección ya existente."
+}

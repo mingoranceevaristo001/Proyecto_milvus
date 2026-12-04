@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+*.pyc
+data/milvus_demo.db
+
+data/comparacion_indices.db/

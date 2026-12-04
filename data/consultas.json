@@ -1,0 +1,42 @@
+[
+  {
+    "query": "¿Qué es una base de datos vectorial y para qué sirve?",
+    "expected_id": "doc_001"
+  },
+  {
+    "query": "¿En qué se diferencia buscar por significado de buscar palabras exactas?",
+    "expected_id": "doc_002"
+  },
+  {
+    "query": "¿Qué vectores numéricos codifican el significado de frases?",
+    "expected_id": "doc_003"
+  },
+  {
+    "query": "¿Qué compara la similitud coseno entre dos embeddings?",
+    "expected_id": "doc_004"
+  },
+  {
+    "query": "Explica el grafo jerárquico para encontrar vecinos próximos.",
+    "expected_id": "doc_005"
+  },
+  {
+    "query": "¿Qué índice revisa todos los vectores y da resultado exacto?",
+    "expected_id": "doc_006"
+  },
+  {
+    "query": "Limitar una búsqueda semántica a una categoría con atributos.",
+    "expected_id": "doc_007"
+  },
+  {
+    "query": "¿Cómo conservar una colección local después de cerrar el programa?",
+    "expected_id": "doc_008"
+  },
+  {
+    "query": "¿Qué operaciones sirven para modificar o quitar registros?",
+    "expected_id": "doc_009"
+  },
+  {
+    "query": "¿Cómo funciona la generación aumentada por recuperación?",
+    "expected_id": "doc_010"
+  }
+]

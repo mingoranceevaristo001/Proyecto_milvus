@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "doc_001",
+    "title": "Qué es una base de datos vectorial",
+    "category": "Bases de datos",
+    "author": "Equipo docente",
+    "date": "2026-01-10",
+    "text": "Almacena representaciones numéricas llamadas embeddings y permite recuperar elementos por similitud semántica, aunque no coincidan las palabras exactas."
+  },
+  {
+    "id": "doc_002",
+    "title": "Búsqueda léxica y semántica",
+    "category": "Bases de datos",
+    "author": "Equipo docente",
+    "date": "2026-02-10",
+    "text": "La búsqueda léxica compara términos; la búsqueda semántica compara significados representados mediante embeddings y encuentra sinónimos o frases equivalentes."
+  },
+  {
+    "id": "doc_003",
+    "title": "Embeddings",
+    "category": "Inteligencia Artificial",
+    "author": "Equipo docente",
+    "date": "2026-03-10",
+    "text": "Un embedding es un vector numérico que representa el significado de un texto. Los textos parecidos suelen quedar próximos en un espacio multidimensional."
+  },
+  {
+    "id": "doc_004",
+    "title": "Similitud coseno",
+    "category": "Matemáticas",
+    "author": "Equipo docente",
+    "date": "2026-04-10",
+    "text": "La similitud coseno mide el coseno del ángulo entre dos vectores. Un valor alto indica direcciones parecidas y permite comparar embeddings."
+  },
+  {
+    "id": "doc_005",
+    "title": "Índice HNSW",
+    "category": "Bases de datos",
+    "author": "Equipo docente",
+    "date": "2026-05-10",
+    "text": "HNSW organiza vectores en un grafo multicapa para acelerar la búsqueda aproximada de vecinos cercanos, con un compromiso entre velocidad, memoria y exactitud."
+  },
+  {
+    "id": "doc_006",
+    "title": "Índice FLAT",
+    "category": "Bases de datos",
+    "author": "Equipo docente",
+    "date": "2026-06-10",
+    "text": "FLAT compara la consulta con todos los vectores. Es una búsqueda exhaustiva y exacta, pero el coste crece con el número de elementos."
+  },
+  {
+    "id": "doc_007",
+    "title": "Filtros por metadatos",
+    "category": "Bases de datos",
+    "author": "Equipo docente",
+    "date": "2026-07-10",
+    "text": "Los metadatos son atributos como categoría, autor o fecha. Los filtros escalares restringen los documentos candidatos durante la búsqueda vectorial."
+  },
+  {
+    "id": "doc_008",
+    "title": "Persistencia en Milvus Lite",
+    "category": "Milvus",
+    "author": "Equipo docente",
+    "date": "2026-08-10",
+    "text": "Milvus Lite puede guardar una colección en un fichero local .db. Al abrir el cliente con la misma ruta, los datos permanecen."
+  },
+  {
+    "id": "doc_009",
+    "title": "Operaciones CRUD",
+    "category": "Milvus",
+    "author": "Equipo docente",
+    "date": "2026-09-10",
+    "text": "Las operaciones CRUD permiten crear, leer, actualizar y borrar registros. Milvus permite insertar vectores, recuperar entidades, actualizar mediante upsert y eliminar por ID."
+  },
+  {
+    "id": "doc_010",
+    "title": "RAG",
+    "category": "Inteligencia Artificial",
+    "author": "Equipo docente",
+    "date": "2026-10-10",
+    "text": "RAG significa Retrieval-Augmented Generation. Recupera fragmentos relevantes y proporciona ese contexto a un modelo generativo para construir una respuesta."
+  },
+  {
+    "id": "doc_011",
+    "title": "Redes: apunte práctico 001",
+    "category": "Redes",
+    "author": "Docencia",
+    "date": "2025-01-01",
+    "text": "Una red informática conecta dispositivos para intercambiar datos y compartir recursos mediante protocolos. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_012",
+    "title": "Sistemas operativos: apunte práctico 002",
+    "category": "Sistemas operativos",
+    "author": "Departamento TIC",
+    "date": "2025-02-02",
+    "text": "Un sistema operativo administra hardware, procesos, memoria, archivos y dispositivos. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_013",
+    "title": "Python: apunte práctico 003",
+    "category": "Python",
+    "author": "Material de prácticas",
+    "date": "2025-03-03",
+    "text": "Python es un lenguaje interpretado y de propósito general usado en automatización, análisis y desarrollo. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_014",
+    "title": "Docker: apunte práctico 004",
+    "category": "Docker",
+    "author": "Docencia",
+    "date": "2025-04-04",
+    "text": "Docker empaqueta aplicaciones y dependencias en contenedores reproducibles basados en imágenes. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_015",
+    "title": "Seguridad: apunte práctico 005",
+    "category": "Seguridad",
+    "author": "Departamento TIC",
+    "date": "2025-05-05",
+    "text": "La seguridad informática protege confidencialidad, integridad y disponibilidad de la información. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_016",
+    "title": "SQL: apunte práctico 006",
+    "category": "SQL",
+    "author": "Material de prácticas",
+    "date": "2025-06-06",
+    "text": "SQL permite definir, consultar y modificar datos en bases de datos relacionales. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_017",
+    "title": "Aprendizaje automático: apunte práctico 007",
+    "category": "Aprendizaje automático",
+    "author": "Docencia",
+    "date": "2025-07-07",
+    "text": "El aprendizaje automático identifica patrones en datos para realizar predicciones o clasificaciones. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_018",
+    "title": "Procesamiento del lenguaje: apunte práctico 008",
+    "category": "Procesamiento del lenguaje",
+    "author": "Departamento TIC",
+    "date": "2025-08-08",
+    "text": "El procesamiento del lenguaje natural estudia técnicas para analizar y generar lenguaje humano. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_019",
+    "title": "Redes: apunte práctico 009",
+    "category": "Redes",
+    "author": "Material de prácticas",
+    "date": "2025-09-09",
+    "text": "Una red informática conecta dispositivos para intercambiar datos y compartir recursos mediante protocolos. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_020",
+    "title": "Sistemas operativos: apunte práctico 010",
+    "category": "Sistemas operativos",
+    "author": "Docencia",
+    "date": "2025-10-10",
+    "text": "Un sistema operativo administra hardware, procesos, memoria, archivos y dispositivos. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_021",
+    "title": "Python: apunte práctico 011",
+    "category": "Python",
+    "author": "Departamento TIC",
+    "date": "2025-11-11",
+    "text": "Python es un lenguaje interpretado y de propósito general usado en automatización, análisis y desarrollo. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_022",
+    "title": "Docker: apunte práctico 012",
+    "category": "Docker",
+    "author": "Material de prácticas",
+    "date": "2025-12-12",
+    "text": "Docker empaqueta aplicaciones y dependencias en contenedores reproducibles basados en imágenes. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_023",
+    "title": "Seguridad: apunte práctico 013",
+    "category": "Seguridad",
+    "author": "Docencia",
+    "date": "2025-01-13",
+    "text": "La seguridad informática protege confidencialidad, integridad y disponibilidad de la información. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_024",
+    "title": "SQL: apunte práctico 014",
+    "category": "SQL",
+    "author": "Departamento TIC",
+    "date": "2025-02-14",
+    "text": "SQL permite definir, consultar y modificar datos en bases de datos relacionales. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_025",
+    "title": "Aprendizaje automático: apunte práctico 015",
+    "category": "Aprendizaje automático",
+    "author": "Material de prácticas",
+    "date": "2025-03-15",
+    "text": "El aprendizaje automático identifica patrones en datos para realizar predicciones o clasificaciones. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_026",
+    "title": "Procesamiento del lenguaje: apunte práctico 016",
+    "category": "Procesamiento del lenguaje",
+    "author": "Docencia",
+    "date": "2025-04-16",
+    "text": "El procesamiento del lenguaje natural estudia técnicas para analizar y generar lenguaje humano. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_027",
+    "title": "Redes: apunte práctico 017",
+    "category": "Redes",
+    "author": "Departamento TIC",
+    "date": "2025-05-17",
+    "text": "Una red informática conecta dispositivos para intercambiar datos y compartir recursos mediante protocolos. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_028",
+    "title": "Sistemas operativos: apunte práctico 018",
+    "category": "Sistemas operativos",
+    "author": "Material de prácticas",
+    "date": "2025-06-18",
+    "text": "Un sistema operativo administra hardware, procesos, memoria, archivos y dispositivos. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_029",
+    "title": "Python: apunte práctico 019",
+    "category": "Python",
+    "author": "Docencia",
+    "date": "2025-07-19",
+    "text": "Python es un lenguaje interpretado y de propósito general usado en automatización, análisis y desarrollo. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_030",
+    "title": "Docker: apunte práctico 020",
+    "category": "Docker",
+    "author": "Departamento TIC",
+    "date": "2025-08-20",
+    "text": "Docker empaqueta aplicaciones y dependencias en contenedores reproducibles basados en imágenes. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_031",
+    "title": "Seguridad: apunte práctico 021",
+    "category": "Seguridad",
+    "author": "Material de prácticas",
+    "date": "2025-09-21",
+    "text": "La seguridad informática protege confidencialidad, integridad y disponibilidad de la información. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_032",
+    "title": "SQL: apunte práctico 022",
+    "category": "SQL",
+    "author": "Docencia",
+    "date": "2025-10-22",
+    "text": "SQL permite definir, consultar y modificar datos en bases de datos relacionales. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_033",
+    "title": "Aprendizaje automático: apunte práctico 023",
+    "category": "Aprendizaje automático",
+    "author": "Departamento TIC",
+    "date": "2025-11-23",
+    "text": "El aprendizaje automático identifica patrones en datos para realizar predicciones o clasificaciones. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_034",
+    "title": "Procesamiento del lenguaje: apunte práctico 024",
+    "category": "Procesamiento del lenguaje",
+    "author": "Material de prácticas",
+    "date": "2025-12-24",
+    "text": "El procesamiento del lenguaje natural estudia técnicas para analizar y generar lenguaje humano. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_035",
+    "title": "Redes: apunte práctico 025",
+    "category": "Redes",
+    "author": "Docencia",
+    "date": "2025-01-25",
+    "text": "Una red informática conecta dispositivos para intercambiar datos y compartir recursos mediante protocolos. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_036",
+    "title": "Sistemas operativos: apunte práctico 026",
+    "category": "Sistemas operativos",
+    "author": "Departamento TIC",
+    "date": "2025-02-26",
+    "text": "Un sistema operativo administra hardware, procesos, memoria, archivos y dispositivos. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_037",
+    "title": "Python: apunte práctico 027",
+    "category": "Python",
+    "author": "Material de prácticas",
+    "date": "2025-03-27",
+    "text": "Python es un lenguaje interpretado y de propósito general usado en automatización, análisis y desarrollo. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_038",
+    "title": "Docker: apunte práctico 028",
+    "category": "Docker",
+    "author": "Docencia",
+    "date": "2025-04-01",
+    "text": "Docker empaqueta aplicaciones y dependencias en contenedores reproducibles basados en imágenes. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_039",
+    "title": "Seguridad: apunte práctico 029",
+    "category": "Seguridad",
+    "author": "Departamento TIC",
+    "date": "2025-05-02",
+    "text": "La seguridad informática protege confidencialidad, integridad y disponibilidad de la información. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_040",
+    "title": "SQL: apunte práctico 030",
+    "category": "SQL",
+    "author": "Material de prácticas",
+    "date": "2025-06-03",
+    "text": "SQL permite definir, consultar y modificar datos en bases de datos relacionales. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_041",
+    "title": "Aprendizaje automático: apunte práctico 031",
+    "category": "Aprendizaje automático",
+    "author": "Docencia",
+    "date": "2025-07-04",
+    "text": "El aprendizaje automático identifica patrones en datos para realizar predicciones o clasificaciones. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_042",
+    "title": "Procesamiento del lenguaje: apunte práctico 032",
+    "category": "Procesamiento del lenguaje",
+    "author": "Departamento TIC",
+    "date": "2025-08-05",
+    "text": "El procesamiento del lenguaje natural estudia técnicas para analizar y generar lenguaje humano. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_043",
+    "title": "Redes: apunte práctico 033",
+    "category": "Redes",
+    "author": "Material de prácticas",
+    "date": "2025-09-06",
+    "text": "Una red informática conecta dispositivos para intercambiar datos y compartir recursos mediante protocolos. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_044",
+    "title": "Sistemas operativos: apunte práctico 034",
+    "category": "Sistemas operativos",
+    "author": "Docencia",
+    "date": "2025-10-07",
+    "text": "Un sistema operativo administra hardware, procesos, memoria, archivos y dispositivos. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_045",
+    "title": "Python: apunte práctico 035",
+    "category": "Python",
+    "author": "Departamento TIC",
+    "date": "2025-11-08",
+    "text": "Python es un lenguaje interpretado y de propósito general usado en automatización, análisis y desarrollo. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_046",
+    "title": "Docker: apunte práctico 036",
+    "category": "Docker",
+    "author": "Material de prácticas",
+    "date": "2025-12-09",
+    "text": "Docker empaqueta aplicaciones y dependencias en contenedores reproducibles basados en imágenes. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_047",
+    "title": "Seguridad: apunte práctico 037",
+    "category": "Seguridad",
+    "author": "Docencia",
+    "date": "2025-01-10",
+    "text": "La seguridad informática protege confidencialidad, integridad y disponibilidad de la información. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_048",
+    "title": "SQL: apunte práctico 038",
+    "category": "SQL",
+    "author": "Departamento TIC",
+    "date": "2025-02-11",
+    "text": "SQL permite definir, consultar y modificar datos en bases de datos relacionales. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_049",
+    "title": "Aprendizaje automático: apunte práctico 039",
+    "category": "Aprendizaje automático",
+    "author": "Material de prácticas",
+    "date": "2025-03-12",
+    "text": "El aprendizaje automático identifica patrones en datos para realizar predicciones o clasificaciones. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_050",
+    "title": "Procesamiento del lenguaje: apunte práctico 040",
+    "category": "Procesamiento del lenguaje",
+    "author": "Docencia",
+    "date": "2025-04-13",
+    "text": "El procesamiento del lenguaje natural estudia técnicas para analizar y generar lenguaje humano. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_051",
+    "title": "Redes: apunte práctico 041",
+    "category": "Redes",
+    "author": "Departamento TIC",
+    "date": "2025-05-14",
+    "text": "Una red informática conecta dispositivos para intercambiar datos y compartir recursos mediante protocolos. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_052",
+    "title": "Sistemas operativos: apunte práctico 042",
+    "category": "Sistemas operativos",
+    "author": "Material de prácticas",
+    "date": "2025-06-15",
+    "text": "Un sistema operativo administra hardware, procesos, memoria, archivos y dispositivos. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_053",
+    "title": "Python: apunte práctico 043",
+    "category": "Python",
+    "author": "Docencia",
+    "date": "2025-07-16",
+    "text": "Python es un lenguaje interpretado y de propósito general usado en automatización, análisis y desarrollo. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_054",
+    "title": "Docker: apunte práctico 044",
+    "category": "Docker",
+    "author": "Departamento TIC",
+    "date": "2025-08-17",
+    "text": "Docker empaqueta aplicaciones y dependencias en contenedores reproducibles basados en imágenes. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_055",
+    "title": "Seguridad: apunte práctico 045",
+    "category": "Seguridad",
+    "author": "Material de prácticas",
+    "date": "2025-09-18",
+    "text": "La seguridad informática protege confidencialidad, integridad y disponibilidad de la información. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_056",
+    "title": "SQL: apunte práctico 046",
+    "category": "SQL",
+    "author": "Docencia",
+    "date": "2025-10-19",
+    "text": "SQL permite definir, consultar y modificar datos en bases de datos relacionales. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_057",
+    "title": "Aprendizaje automático: apunte práctico 047",
+    "category": "Aprendizaje automático",
+    "author": "Departamento TIC",
+    "date": "2025-11-20",
+    "text": "El aprendizaje automático identifica patrones en datos para realizar predicciones o clasificaciones. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_058",
+    "title": "Procesamiento del lenguaje: apunte práctico 048",
+    "category": "Procesamiento del lenguaje",
+    "author": "Material de prácticas",
+    "date": "2025-12-21",
+    "text": "El procesamiento del lenguaje natural estudia técnicas para analizar y generar lenguaje humano. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_059",
+    "title": "Redes: apunte práctico 049",
+    "category": "Redes",
+    "author": "Docencia",
+    "date": "2025-01-22",
+    "text": "Una red informática conecta dispositivos para intercambiar datos y compartir recursos mediante protocolos. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_060",
+    "title": "Sistemas operativos: apunte práctico 050",
+    "category": "Sistemas operativos",
+    "author": "Departamento TIC",
+    "date": "2025-02-23",
+    "text": "Un sistema operativo administra hardware, procesos, memoria, archivos y dispositivos. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_061",
+    "title": "Python: apunte práctico 051",
+    "category": "Python",
+    "author": "Material de prácticas",
+    "date": "2025-03-24",
+    "text": "Python es un lenguaje interpretado y de propósito general usado en automatización, análisis y desarrollo. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_062",
+    "title": "Docker: apunte práctico 052",
+    "category": "Docker",
+    "author": "Docencia",
+    "date": "2025-04-25",
+    "text": "Docker empaqueta aplicaciones y dependencias en contenedores reproducibles basados en imágenes. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_063",
+    "title": "Seguridad: apunte práctico 053",
+    "category": "Seguridad",
+    "author": "Departamento TIC",
+    "date": "2025-05-26",
+    "text": "La seguridad informática protege confidencialidad, integridad y disponibilidad de la información. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_064",
+    "title": "SQL: apunte práctico 054",
+    "category": "SQL",
+    "author": "Material de prácticas",
+    "date": "2025-06-27",
+    "text": "SQL permite definir, consultar y modificar datos en bases de datos relacionales. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_065",
+    "title": "Aprendizaje automático: apunte práctico 055",
+    "category": "Aprendizaje automático",
+    "author": "Docencia",
+    "date": "2025-07-01",
+    "text": "El aprendizaje automático identifica patrones en datos para realizar predicciones o clasificaciones. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_066",
+    "title": "Procesamiento del lenguaje: apunte práctico 056",
+    "category": "Procesamiento del lenguaje",
+    "author": "Departamento TIC",
+    "date": "2025-08-02",
+    "text": "El procesamiento del lenguaje natural estudia técnicas para analizar y generar lenguaje humano. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_067",
+    "title": "Redes: apunte práctico 057",
+    "category": "Redes",
+    "author": "Material de prácticas",
+    "date": "2025-09-03",
+    "text": "Una red informática conecta dispositivos para intercambiar datos y compartir recursos mediante protocolos. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_068",
+    "title": "Sistemas operativos: apunte práctico 058",
+    "category": "Sistemas operativos",
+    "author": "Docencia",
+    "date": "2025-10-04",
+    "text": "Un sistema operativo administra hardware, procesos, memoria, archivos y dispositivos. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_069",
+    "title": "Python: apunte práctico 059",
+    "category": "Python",
+    "author": "Departamento TIC",
+    "date": "2025-11-05",
+    "text": "Python es un lenguaje interpretado y de propósito general usado en automatización, análisis y desarrollo. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_070",
+    "title": "Docker: apunte práctico 060",
+    "category": "Docker",
+    "author": "Material de prácticas",
+    "date": "2025-12-06",
+    "text": "Docker empaqueta aplicaciones y dependencias en contenedores reproducibles basados en imágenes. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_071",
+    "title": "Seguridad: apunte práctico 061",
+    "category": "Seguridad",
+    "author": "Docencia",
+    "date": "2025-01-07",
+    "text": "La seguridad informática protege confidencialidad, integridad y disponibilidad de la información. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_072",
+    "title": "SQL: apunte práctico 062",
+    "category": "SQL",
+    "author": "Departamento TIC",
+    "date": "2025-02-08",
+    "text": "SQL permite definir, consultar y modificar datos en bases de datos relacionales. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_073",
+    "title": "Aprendizaje automático: apunte práctico 063",
+    "category": "Aprendizaje automático",
+    "author": "Material de prácticas",
+    "date": "2025-03-09",
+    "text": "El aprendizaje automático identifica patrones en datos para realizar predicciones o clasificaciones. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_074",
+    "title": "Procesamiento del lenguaje: apunte práctico 064",
+    "category": "Procesamiento del lenguaje",
+    "author": "Docencia",
+    "date": "2025-04-10",
+    "text": "El procesamiento del lenguaje natural estudia técnicas para analizar y generar lenguaje humano. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_075",
+    "title": "Redes: apunte práctico 065",
+    "category": "Redes",
+    "author": "Departamento TIC",
+    "date": "2025-05-11",
+    "text": "Una red informática conecta dispositivos para intercambiar datos y compartir recursos mediante protocolos. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_076",
+    "title": "Sistemas operativos: apunte práctico 066",
+    "category": "Sistemas operativos",
+    "author": "Material de prácticas",
+    "date": "2025-06-12",
+    "text": "Un sistema operativo administra hardware, procesos, memoria, archivos y dispositivos. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_077",
+    "title": "Python: apunte práctico 067",
+    "category": "Python",
+    "author": "Docencia",
+    "date": "2025-07-13",
+    "text": "Python es un lenguaje interpretado y de propósito general usado en automatización, análisis y desarrollo. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_078",
+    "title": "Docker: apunte práctico 068",
+    "category": "Docker",
+    "author": "Departamento TIC",
+    "date": "2025-08-14",
+    "text": "Docker empaqueta aplicaciones y dependencias en contenedores reproducibles basados en imágenes. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_079",
+    "title": "Seguridad: apunte práctico 069",
+    "category": "Seguridad",
+    "author": "Material de prácticas",
+    "date": "2025-09-15",
+    "text": "La seguridad informática protege confidencialidad, integridad y disponibilidad de la información. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_080",
+    "title": "SQL: apunte práctico 070",
+    "category": "SQL",
+    "author": "Docencia",
+    "date": "2025-10-16",
+    "text": "SQL permite definir, consultar y modificar datos en bases de datos relacionales. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_081",
+    "title": "Aprendizaje automático: apunte práctico 071",
+    "category": "Aprendizaje automático",
+    "author": "Departamento TIC",
+    "date": "2025-11-17",
+    "text": "El aprendizaje automático identifica patrones en datos para realizar predicciones o clasificaciones. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_082",
+    "title": "Procesamiento del lenguaje: apunte práctico 072",
+    "category": "Procesamiento del lenguaje",
+    "author": "Material de prácticas",
+    "date": "2025-12-18",
+    "text": "El procesamiento del lenguaje natural estudia técnicas para analizar y generar lenguaje humano. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_083",
+    "title": "Redes: apunte práctico 073",
+    "category": "Redes",
+    "author": "Docencia",
+    "date": "2025-01-19",
+    "text": "Una red informática conecta dispositivos para intercambiar datos y compartir recursos mediante protocolos. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_084",
+    "title": "Sistemas operativos: apunte práctico 074",
+    "category": "Sistemas operativos",
+    "author": "Departamento TIC",
+    "date": "2025-02-20",
+    "text": "Un sistema operativo administra hardware, procesos, memoria, archivos y dispositivos. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_085",
+    "title": "Python: apunte práctico 075",
+    "category": "Python",
+    "author": "Material de prácticas",
+    "date": "2025-03-21",
+    "text": "Python es un lenguaje interpretado y de propósito general usado en automatización, análisis y desarrollo. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_086",
+    "title": "Docker: apunte práctico 076",
+    "category": "Docker",
+    "author": "Docencia",
+    "date": "2025-04-22",
+    "text": "Docker empaqueta aplicaciones y dependencias en contenedores reproducibles basados en imágenes. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_087",
+    "title": "Seguridad: apunte práctico 077",
+    "category": "Seguridad",
+    "author": "Departamento TIC",
+    "date": "2025-05-23",
+    "text": "La seguridad informática protege confidencialidad, integridad y disponibilidad de la información. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_088",
+    "title": "SQL: apunte práctico 078",
+    "category": "SQL",
+    "author": "Material de prácticas",
+    "date": "2025-06-24",
+    "text": "SQL permite definir, consultar y modificar datos en bases de datos relacionales. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_089",
+    "title": "Aprendizaje automático: apunte práctico 079",
+    "category": "Aprendizaje automático",
+    "author": "Docencia",
+    "date": "2025-07-25",
+    "text": "El aprendizaje automático identifica patrones en datos para realizar predicciones o clasificaciones. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_090",
+    "title": "Procesamiento del lenguaje: apunte práctico 080",
+    "category": "Procesamiento del lenguaje",
+    "author": "Departamento TIC",
+    "date": "2025-08-26",
+    "text": "El procesamiento del lenguaje natural estudia técnicas para analizar y generar lenguaje humano. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_091",
+    "title": "Redes: apunte práctico 081",
+    "category": "Redes",
+    "author": "Material de prácticas",
+    "date": "2025-09-27",
+    "text": "Una red informática conecta dispositivos para intercambiar datos y compartir recursos mediante protocolos. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_092",
+    "title": "Sistemas operativos: apunte práctico 082",
+    "category": "Sistemas operativos",
+    "author": "Docencia",
+    "date": "2025-10-01",
+    "text": "Un sistema operativo administra hardware, procesos, memoria, archivos y dispositivos. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_093",
+    "title": "Python: apunte práctico 083",
+    "category": "Python",
+    "author": "Departamento TIC",
+    "date": "2025-11-02",
+    "text": "Python es un lenguaje interpretado y de propósito general usado en automatización, análisis y desarrollo. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_094",
+    "title": "Docker: apunte práctico 084",
+    "category": "Docker",
+    "author": "Material de prácticas",
+    "date": "2025-12-03",
+    "text": "Docker empaqueta aplicaciones y dependencias en contenedores reproducibles basados en imágenes. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_095",
+    "title": "Seguridad: apunte práctico 085",
+    "category": "Seguridad",
+    "author": "Docencia",
+    "date": "2025-01-04",
+    "text": "La seguridad informática protege confidencialidad, integridad y disponibilidad de la información. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_096",
+    "title": "SQL: apunte práctico 086",
+    "category": "SQL",
+    "author": "Departamento TIC",
+    "date": "2025-02-05",
+    "text": "SQL permite definir, consultar y modificar datos en bases de datos relacionales. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_097",
+    "title": "Aprendizaje automático: apunte práctico 087",
+    "category": "Aprendizaje automático",
+    "author": "Material de prácticas",
+    "date": "2025-03-06",
+    "text": "El aprendizaje automático identifica patrones en datos para realizar predicciones o clasificaciones. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_098",
+    "title": "Procesamiento del lenguaje: apunte práctico 088",
+    "category": "Procesamiento del lenguaje",
+    "author": "Docencia",
+    "date": "2025-04-07",
+    "text": "El procesamiento del lenguaje natural estudia técnicas para analizar y generar lenguaje humano. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_099",
+    "title": "Redes: apunte práctico 089",
+    "category": "Redes",
+    "author": "Departamento TIC",
+    "date": "2025-05-08",
+    "text": "Una red informática conecta dispositivos para intercambiar datos y compartir recursos mediante protocolos. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_100",
+    "title": "Sistemas operativos: apunte práctico 090",
+    "category": "Sistemas operativos",
+    "author": "Material de prácticas",
+    "date": "2025-06-09",
+    "text": "Un sistema operativo administra hardware, procesos, memoria, archivos y dispositivos. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_101",
+    "title": "Python: apunte práctico 091",
+    "category": "Python",
+    "author": "Docencia",
+    "date": "2025-07-10",
+    "text": "Python es un lenguaje interpretado y de propósito general usado en automatización, análisis y desarrollo. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_102",
+    "title": "Docker: apunte práctico 092",
+    "category": "Docker",
+    "author": "Departamento TIC",
+    "date": "2025-08-11",
+    "text": "Docker empaqueta aplicaciones y dependencias en contenedores reproducibles basados en imágenes. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_103",
+    "title": "Seguridad: apunte práctico 093",
+    "category": "Seguridad",
+    "author": "Material de prácticas",
+    "date": "2025-09-12",
+    "text": "La seguridad informática protege confidencialidad, integridad y disponibilidad de la información. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_104",
+    "title": "SQL: apunte práctico 094",
+    "category": "SQL",
+    "author": "Docencia",
+    "date": "2025-10-13",
+    "text": "SQL permite definir, consultar y modificar datos en bases de datos relacionales. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_105",
+    "title": "Aprendizaje automático: apunte práctico 095",
+    "category": "Aprendizaje automático",
+    "author": "Departamento TIC",
+    "date": "2025-11-14",
+    "text": "El aprendizaje automático identifica patrones en datos para realizar predicciones o clasificaciones. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_106",
+    "title": "Procesamiento del lenguaje: apunte práctico 096",
+    "category": "Procesamiento del lenguaje",
+    "author": "Material de prácticas",
+    "date": "2025-12-15",
+    "text": "El procesamiento del lenguaje natural estudia técnicas para analizar y generar lenguaje humano. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_107",
+    "title": "Redes: apunte práctico 097",
+    "category": "Redes",
+    "author": "Docencia",
+    "date": "2025-01-16",
+    "text": "Una red informática conecta dispositivos para intercambiar datos y compartir recursos mediante protocolos. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_108",
+    "title": "Sistemas operativos: apunte práctico 098",
+    "category": "Sistemas operativos",
+    "author": "Departamento TIC",
+    "date": "2025-02-17",
+    "text": "Un sistema operativo administra hardware, procesos, memoria, archivos y dispositivos. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_109",
+    "title": "Python: apunte práctico 099",
+    "category": "Python",
+    "author": "Material de prácticas",
+    "date": "2025-03-18",
+    "text": "Python es un lenguaje interpretado y de propósito general usado en automatización, análisis y desarrollo. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_110",
+    "title": "Docker: apunte práctico 100",
+    "category": "Docker",
+    "author": "Docencia",
+    "date": "2025-04-19",
+    "text": "Docker empaqueta aplicaciones y dependencias en contenedores reproducibles basados en imágenes. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_111",
+    "title": "Seguridad: apunte práctico 101",
+    "category": "Seguridad",
+    "author": "Departamento TIC",
+    "date": "2025-05-20",
+    "text": "La seguridad informática protege confidencialidad, integridad y disponibilidad de la información. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_112",
+    "title": "SQL: apunte práctico 102",
+    "category": "SQL",
+    "author": "Material de prácticas",
+    "date": "2025-06-21",
+    "text": "SQL permite definir, consultar y modificar datos en bases de datos relacionales. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_113",
+    "title": "Aprendizaje automático: apunte práctico 103",
+    "category": "Aprendizaje automático",
+    "author": "Docencia",
+    "date": "2025-07-22",
+    "text": "El aprendizaje automático identifica patrones en datos para realizar predicciones o clasificaciones. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_114",
+    "title": "Procesamiento del lenguaje: apunte práctico 104",
+    "category": "Procesamiento del lenguaje",
+    "author": "Departamento TIC",
+    "date": "2025-08-23",
+    "text": "El procesamiento del lenguaje natural estudia técnicas para analizar y generar lenguaje humano. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_115",
+    "title": "Redes: apunte práctico 105",
+    "category": "Redes",
+    "author": "Material de prácticas",
+    "date": "2025-09-24",
+    "text": "Una red informática conecta dispositivos para intercambiar datos y compartir recursos mediante protocolos. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_116",
+    "title": "Sistemas operativos: apunte práctico 106",
+    "category": "Sistemas operativos",
+    "author": "Docencia",
+    "date": "2025-10-25",
+    "text": "Un sistema operativo administra hardware, procesos, memoria, archivos y dispositivos. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_117",
+    "title": "Python: apunte práctico 107",
+    "category": "Python",
+    "author": "Departamento TIC",
+    "date": "2025-11-26",
+    "text": "Python es un lenguaje interpretado y de propósito general usado en automatización, análisis y desarrollo. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_118",
+    "title": "Docker: apunte práctico 108",
+    "category": "Docker",
+    "author": "Material de prácticas",
+    "date": "2025-12-27",
+    "text": "Docker empaqueta aplicaciones y dependencias en contenedores reproducibles basados en imágenes. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_119",
+    "title": "Seguridad: apunte práctico 109",
+    "category": "Seguridad",
+    "author": "Docencia",
+    "date": "2025-01-01",
+    "text": "La seguridad informática protege confidencialidad, integridad y disponibilidad de la información. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_120",
+    "title": "SQL: apunte práctico 110",
+    "category": "SQL",
+    "author": "Departamento TIC",
+    "date": "2025-02-02",
+    "text": "SQL permite definir, consultar y modificar datos en bases de datos relacionales. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_121",
+    "title": "Aprendizaje automático: apunte práctico 111",
+    "category": "Aprendizaje automático",
+    "author": "Material de prácticas",
+    "date": "2025-03-03",
+    "text": "El aprendizaje automático identifica patrones en datos para realizar predicciones o clasificaciones. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_122",
+    "title": "Procesamiento del lenguaje: apunte práctico 112",
+    "category": "Procesamiento del lenguaje",
+    "author": "Docencia",
+    "date": "2025-04-04",
+    "text": "El procesamiento del lenguaje natural estudia técnicas para analizar y generar lenguaje humano. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_123",
+    "title": "Redes: apunte práctico 113",
+    "category": "Redes",
+    "author": "Departamento TIC",
+    "date": "2025-05-05",
+    "text": "Una red informática conecta dispositivos para intercambiar datos y compartir recursos mediante protocolos. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_124",
+    "title": "Sistemas operativos: apunte práctico 114",
+    "category": "Sistemas operativos",
+    "author": "Material de prácticas",
+    "date": "2025-06-06",
+    "text": "Un sistema operativo administra hardware, procesos, memoria, archivos y dispositivos. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_125",
+    "title": "Python: apunte práctico 115",
+    "category": "Python",
+    "author": "Docencia",
+    "date": "2025-07-07",
+    "text": "Python es un lenguaje interpretado y de propósito general usado en automatización, análisis y desarrollo. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_126",
+    "title": "Docker: apunte práctico 116",
+    "category": "Docker",
+    "author": "Departamento TIC",
+    "date": "2025-08-08",
+    "text": "Docker empaqueta aplicaciones y dependencias en contenedores reproducibles basados en imágenes. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_127",
+    "title": "Seguridad: apunte práctico 117",
+    "category": "Seguridad",
+    "author": "Material de prácticas",
+    "date": "2025-09-09",
+    "text": "La seguridad informática protege confidencialidad, integridad y disponibilidad de la información. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_128",
+    "title": "SQL: apunte práctico 118",
+    "category": "SQL",
+    "author": "Docencia",
+    "date": "2025-10-10",
+    "text": "SQL permite definir, consultar y modificar datos en bases de datos relacionales. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_129",
+    "title": "Aprendizaje automático: apunte práctico 119",
+    "category": "Aprendizaje automático",
+    "author": "Departamento TIC",
+    "date": "2025-11-11",
+    "text": "El aprendizaje automático identifica patrones en datos para realizar predicciones o clasificaciones. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_130",
+    "title": "Procesamiento del lenguaje: apunte práctico 120",
+    "category": "Procesamiento del lenguaje",
+    "author": "Material de prácticas",
+    "date": "2025-12-12",
+    "text": "El procesamiento del lenguaje natural estudia técnicas para analizar y generar lenguaje humano. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_131",
+    "title": "Redes: apunte práctico 121",
+    "category": "Redes",
+    "author": "Docencia",
+    "date": "2025-01-13",
+    "text": "Una red informática conecta dispositivos para intercambiar datos y compartir recursos mediante protocolos. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_132",
+    "title": "Sistemas operativos: apunte práctico 122",
+    "category": "Sistemas operativos",
+    "author": "Departamento TIC",
+    "date": "2025-02-14",
+    "text": "Un sistema operativo administra hardware, procesos, memoria, archivos y dispositivos. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_133",
+    "title": "Python: apunte práctico 123",
+    "category": "Python",
+    "author": "Material de prácticas",
+    "date": "2025-03-15",
+    "text": "Python es un lenguaje interpretado y de propósito general usado en automatización, análisis y desarrollo. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_134",
+    "title": "Docker: apunte práctico 124",
+    "category": "Docker",
+    "author": "Docencia",
+    "date": "2025-04-16",
+    "text": "Docker empaqueta aplicaciones y dependencias en contenedores reproducibles basados en imágenes. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_135",
+    "title": "Seguridad: apunte práctico 125",
+    "category": "Seguridad",
+    "author": "Departamento TIC",
+    "date": "2025-05-17",
+    "text": "La seguridad informática protege confidencialidad, integridad y disponibilidad de la información. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_136",
+    "title": "SQL: apunte práctico 126",
+    "category": "SQL",
+    "author": "Material de prácticas",
+    "date": "2025-06-18",
+    "text": "SQL permite definir, consultar y modificar datos en bases de datos relacionales. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_137",
+    "title": "Aprendizaje automático: apunte práctico 127",
+    "category": "Aprendizaje automático",
+    "author": "Docencia",
+    "date": "2025-07-19",
+    "text": "El aprendizaje automático identifica patrones en datos para realizar predicciones o clasificaciones. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_138",
+    "title": "Procesamiento del lenguaje: apunte práctico 128",
+    "category": "Procesamiento del lenguaje",
+    "author": "Departamento TIC",
+    "date": "2025-08-20",
+    "text": "El procesamiento del lenguaje natural estudia técnicas para analizar y generar lenguaje humano. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_139",
+    "title": "Redes: apunte práctico 129",
+    "category": "Redes",
+    "author": "Material de prácticas",
+    "date": "2025-09-21",
+    "text": "Una red informática conecta dispositivos para intercambiar datos y compartir recursos mediante protocolos. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_140",
+    "title": "Sistemas operativos: apunte práctico 130",
+    "category": "Sistemas operativos",
+    "author": "Docencia",
+    "date": "2025-10-22",
+    "text": "Un sistema operativo administra hardware, procesos, memoria, archivos y dispositivos. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_141",
+    "title": "Python: apunte práctico 131",
+    "category": "Python",
+    "author": "Departamento TIC",
+    "date": "2025-11-23",
+    "text": "Python es un lenguaje interpretado y de propósito general usado en automatización, análisis y desarrollo. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_142",
+    "title": "Docker: apunte práctico 132",
+    "category": "Docker",
+    "author": "Material de prácticas",
+    "date": "2025-12-24",
+    "text": "Docker empaqueta aplicaciones y dependencias en contenedores reproducibles basados en imágenes. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_143",
+    "title": "Seguridad: apunte práctico 133",
+    "category": "Seguridad",
+    "author": "Docencia",
+    "date": "2025-01-25",
+    "text": "La seguridad informática protege confidencialidad, integridad y disponibilidad de la información. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_144",
+    "title": "SQL: apunte práctico 134",
+    "category": "SQL",
+    "author": "Departamento TIC",
+    "date": "2025-02-26",
+    "text": "SQL permite definir, consultar y modificar datos en bases de datos relacionales. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_145",
+    "title": "Aprendizaje automático: apunte práctico 135",
+    "category": "Aprendizaje automático",
+    "author": "Material de prácticas",
+    "date": "2025-03-27",
+    "text": "El aprendizaje automático identifica patrones en datos para realizar predicciones o clasificaciones. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_146",
+    "title": "Procesamiento del lenguaje: apunte práctico 136",
+    "category": "Procesamiento del lenguaje",
+    "author": "Docencia",
+    "date": "2025-04-01",
+    "text": "El procesamiento del lenguaje natural estudia técnicas para analizar y generar lenguaje humano. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_147",
+    "title": "Redes: apunte práctico 137",
+    "category": "Redes",
+    "author": "Departamento TIC",
+    "date": "2025-05-02",
+    "text": "Una red informática conecta dispositivos para intercambiar datos y compartir recursos mediante protocolos. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_148",
+    "title": "Sistemas operativos: apunte práctico 138",
+    "category": "Sistemas operativos",
+    "author": "Material de prácticas",
+    "date": "2025-06-03",
+    "text": "Un sistema operativo administra hardware, procesos, memoria, archivos y dispositivos. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_149",
+    "title": "Python: apunte práctico 139",
+    "category": "Python",
+    "author": "Docencia",
+    "date": "2025-07-04",
+    "text": "Python es un lenguaje interpretado y de propósito general usado en automatización, análisis y desarrollo. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_150",
+    "title": "Docker: apunte práctico 140",
+    "category": "Docker",
+    "author": "Departamento TIC",
+    "date": "2025-08-05",
+    "text": "Docker empaqueta aplicaciones y dependencias en contenedores reproducibles basados en imágenes. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_151",
+    "title": "Seguridad: apunte práctico 141",
+    "category": "Seguridad",
+    "author": "Material de prácticas",
+    "date": "2025-09-06",
+    "text": "La seguridad informática protege confidencialidad, integridad y disponibilidad de la información. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_152",
+    "title": "SQL: apunte práctico 142",
+    "category": "SQL",
+    "author": "Docencia",
+    "date": "2025-10-07",
+    "text": "SQL permite definir, consultar y modificar datos en bases de datos relacionales. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_153",
+    "title": "Aprendizaje automático: apunte práctico 143",
+    "category": "Aprendizaje automático",
+    "author": "Departamento TIC",
+    "date": "2025-11-08",
+    "text": "El aprendizaje automático identifica patrones en datos para realizar predicciones o clasificaciones. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_154",
+    "title": "Procesamiento del lenguaje: apunte práctico 144",
+    "category": "Procesamiento del lenguaje",
+    "author": "Material de prácticas",
+    "date": "2025-12-09",
+    "text": "El procesamiento del lenguaje natural estudia técnicas para analizar y generar lenguaje humano. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_155",
+    "title": "Redes: apunte práctico 145",
+    "category": "Redes",
+    "author": "Docencia",
+    "date": "2025-01-10",
+    "text": "Una red informática conecta dispositivos para intercambiar datos y compartir recursos mediante protocolos. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_156",
+    "title": "Sistemas operativos: apunte práctico 146",
+    "category": "Sistemas operativos",
+    "author": "Departamento TIC",
+    "date": "2025-02-11",
+    "text": "Un sistema operativo administra hardware, procesos, memoria, archivos y dispositivos. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_157",
+    "title": "Python: apunte práctico 147",
+    "category": "Python",
+    "author": "Material de prácticas",
+    "date": "2025-03-12",
+    "text": "Python es un lenguaje interpretado y de propósito general usado en automatización, análisis y desarrollo. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_158",
+    "title": "Docker: apunte práctico 148",
+    "category": "Docker",
+    "author": "Docencia",
+    "date": "2025-04-13",
+    "text": "Docker empaqueta aplicaciones y dependencias en contenedores reproducibles basados en imágenes. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_159",
+    "title": "Seguridad: apunte práctico 149",
+    "category": "Seguridad",
+    "author": "Departamento TIC",
+    "date": "2025-05-14",
+    "text": "La seguridad informática protege confidencialidad, integridad y disponibilidad de la información. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_160",
+    "title": "SQL: apunte práctico 150",
+    "category": "SQL",
+    "author": "Material de prácticas",
+    "date": "2025-06-15",
+    "text": "SQL permite definir, consultar y modificar datos en bases de datos relacionales. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_161",
+    "title": "Aprendizaje automático: apunte práctico 151",
+    "category": "Aprendizaje automático",
+    "author": "Docencia",
+    "date": "2025-07-16",
+    "text": "El aprendizaje automático identifica patrones en datos para realizar predicciones o clasificaciones. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_162",
+    "title": "Procesamiento del lenguaje: apunte práctico 152",
+    "category": "Procesamiento del lenguaje",
+    "author": "Departamento TIC",
+    "date": "2025-08-17",
+    "text": "El procesamiento del lenguaje natural estudia técnicas para analizar y generar lenguaje humano. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_163",
+    "title": "Redes: apunte práctico 153",
+    "category": "Redes",
+    "author": "Material de prácticas",
+    "date": "2025-09-18",
+    "text": "Una red informática conecta dispositivos para intercambiar datos y compartir recursos mediante protocolos. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_164",
+    "title": "Sistemas operativos: apunte práctico 154",
+    "category": "Sistemas operativos",
+    "author": "Docencia",
+    "date": "2025-10-19",
+    "text": "Un sistema operativo administra hardware, procesos, memoria, archivos y dispositivos. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_165",
+    "title": "Python: apunte práctico 155",
+    "category": "Python",
+    "author": "Departamento TIC",
+    "date": "2025-11-20",
+    "text": "Python es un lenguaje interpretado y de propósito general usado en automatización, análisis y desarrollo. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_166",
+    "title": "Docker: apunte práctico 156",
+    "category": "Docker",
+    "author": "Material de prácticas",
+    "date": "2025-12-21",
+    "text": "Docker empaqueta aplicaciones y dependencias en contenedores reproducibles basados en imágenes. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_167",
+    "title": "Seguridad: apunte práctico 157",
+    "category": "Seguridad",
+    "author": "Docencia",
+    "date": "2025-01-22",
+    "text": "La seguridad informática protege confidencialidad, integridad y disponibilidad de la información. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_168",
+    "title": "SQL: apunte práctico 158",
+    "category": "SQL",
+    "author": "Departamento TIC",
+    "date": "2025-02-23",
+    "text": "SQL permite definir, consultar y modificar datos en bases de datos relacionales. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_169",
+    "title": "Aprendizaje automático: apunte práctico 159",
+    "category": "Aprendizaje automático",
+    "author": "Material de prácticas",
+    "date": "2025-03-24",
+    "text": "El aprendizaje automático identifica patrones en datos para realizar predicciones o clasificaciones. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_170",
+    "title": "Procesamiento del lenguaje: apunte práctico 160",
+    "category": "Procesamiento del lenguaje",
+    "author": "Docencia",
+    "date": "2025-04-25",
+    "text": "El procesamiento del lenguaje natural estudia técnicas para analizar y generar lenguaje humano. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_171",
+    "title": "Redes: apunte práctico 161",
+    "category": "Redes",
+    "author": "Departamento TIC",
+    "date": "2025-05-26",
+    "text": "Una red informática conecta dispositivos para intercambiar datos y compartir recursos mediante protocolos. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_172",
+    "title": "Sistemas operativos: apunte práctico 162",
+    "category": "Sistemas operativos",
+    "author": "Material de prácticas",
+    "date": "2025-06-27",
+    "text": "Un sistema operativo administra hardware, procesos, memoria, archivos y dispositivos. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_173",
+    "title": "Python: apunte práctico 163",
+    "category": "Python",
+    "author": "Docencia",
+    "date": "2025-07-01",
+    "text": "Python es un lenguaje interpretado y de propósito general usado en automatización, análisis y desarrollo. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_174",
+    "title": "Docker: apunte práctico 164",
+    "category": "Docker",
+    "author": "Departamento TIC",
+    "date": "2025-08-02",
+    "text": "Docker empaqueta aplicaciones y dependencias en contenedores reproducibles basados en imágenes. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_175",
+    "title": "Seguridad: apunte práctico 165",
+    "category": "Seguridad",
+    "author": "Material de prácticas",
+    "date": "2025-09-03",
+    "text": "La seguridad informática protege confidencialidad, integridad y disponibilidad de la información. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_176",
+    "title": "SQL: apunte práctico 166",
+    "category": "SQL",
+    "author": "Docencia",
+    "date": "2025-10-04",
+    "text": "SQL permite definir, consultar y modificar datos en bases de datos relacionales. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_177",
+    "title": "Aprendizaje automático: apunte práctico 167",
+    "category": "Aprendizaje automático",
+    "author": "Departamento TIC",
+    "date": "2025-11-05",
+    "text": "El aprendizaje automático identifica patrones en datos para realizar predicciones o clasificaciones. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_178",
+    "title": "Procesamiento del lenguaje: apunte práctico 168",
+    "category": "Procesamiento del lenguaje",
+    "author": "Material de prácticas",
+    "date": "2025-12-06",
+    "text": "El procesamiento del lenguaje natural estudia técnicas para analizar y generar lenguaje humano. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_179",
+    "title": "Redes: apunte práctico 169",
+    "category": "Redes",
+    "author": "Docencia",
+    "date": "2025-01-07",
+    "text": "Una red informática conecta dispositivos para intercambiar datos y compartir recursos mediante protocolos. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_180",
+    "title": "Sistemas operativos: apunte práctico 170",
+    "category": "Sistemas operativos",
+    "author": "Departamento TIC",
+    "date": "2025-02-08",
+    "text": "Un sistema operativo administra hardware, procesos, memoria, archivos y dispositivos. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_181",
+    "title": "Python: apunte práctico 171",
+    "category": "Python",
+    "author": "Material de prácticas",
+    "date": "2025-03-09",
+    "text": "Python es un lenguaje interpretado y de propósito general usado en automatización, análisis y desarrollo. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_182",
+    "title": "Docker: apunte práctico 172",
+    "category": "Docker",
+    "author": "Docencia",
+    "date": "2025-04-10",
+    "text": "Docker empaqueta aplicaciones y dependencias en contenedores reproducibles basados en imágenes. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_183",
+    "title": "Seguridad: apunte práctico 173",
+    "category": "Seguridad",
+    "author": "Departamento TIC",
+    "date": "2025-05-11",
+    "text": "La seguridad informática protege confidencialidad, integridad y disponibilidad de la información. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_184",
+    "title": "SQL: apunte práctico 174",
+    "category": "SQL",
+    "author": "Material de prácticas",
+    "date": "2025-06-12",
+    "text": "SQL permite definir, consultar y modificar datos en bases de datos relacionales. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_185",
+    "title": "Aprendizaje automático: apunte práctico 175",
+    "category": "Aprendizaje automático",
+    "author": "Docencia",
+    "date": "2025-07-13",
+    "text": "El aprendizaje automático identifica patrones en datos para realizar predicciones o clasificaciones. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_186",
+    "title": "Procesamiento del lenguaje: apunte práctico 176",
+    "category": "Procesamiento del lenguaje",
+    "author": "Departamento TIC",
+    "date": "2025-08-14",
+    "text": "El procesamiento del lenguaje natural estudia técnicas para analizar y generar lenguaje humano. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_187",
+    "title": "Redes: apunte práctico 177",
+    "category": "Redes",
+    "author": "Material de prácticas",
+    "date": "2025-09-15",
+    "text": "Una red informática conecta dispositivos para intercambiar datos y compartir recursos mediante protocolos. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_188",
+    "title": "Sistemas operativos: apunte práctico 178",
+    "category": "Sistemas operativos",
+    "author": "Docencia",
+    "date": "2025-10-16",
+    "text": "Un sistema operativo administra hardware, procesos, memoria, archivos y dispositivos. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_189",
+    "title": "Python: apunte práctico 179",
+    "category": "Python",
+    "author": "Departamento TIC",
+    "date": "2025-11-17",
+    "text": "Python es un lenguaje interpretado y de propósito general usado en automatización, análisis y desarrollo. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_190",
+    "title": "Docker: apunte práctico 180",
+    "category": "Docker",
+    "author": "Material de prácticas",
+    "date": "2025-12-18",
+    "text": "Docker empaqueta aplicaciones y dependencias en contenedores reproducibles basados en imágenes. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_191",
+    "title": "Seguridad: apunte práctico 181",
+    "category": "Seguridad",
+    "author": "Docencia",
+    "date": "2025-01-19",
+    "text": "La seguridad informática protege confidencialidad, integridad y disponibilidad de la información. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_192",
+    "title": "SQL: apunte práctico 182",
+    "category": "SQL",
+    "author": "Departamento TIC",
+    "date": "2025-02-20",
+    "text": "SQL permite definir, consultar y modificar datos en bases de datos relacionales. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_193",
+    "title": "Aprendizaje automático: apunte práctico 183",
+    "category": "Aprendizaje automático",
+    "author": "Material de prácticas",
+    "date": "2025-03-21",
+    "text": "El aprendizaje automático identifica patrones en datos para realizar predicciones o clasificaciones. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_194",
+    "title": "Procesamiento del lenguaje: apunte práctico 184",
+    "category": "Procesamiento del lenguaje",
+    "author": "Docencia",
+    "date": "2025-04-22",
+    "text": "El procesamiento del lenguaje natural estudia técnicas para analizar y generar lenguaje humano. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_195",
+    "title": "Redes: apunte práctico 185",
+    "category": "Redes",
+    "author": "Departamento TIC",
+    "date": "2025-05-23",
+    "text": "Una red informática conecta dispositivos para intercambiar datos y compartir recursos mediante protocolos. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_196",
+    "title": "Sistemas operativos: apunte práctico 186",
+    "category": "Sistemas operativos",
+    "author": "Material de prácticas",
+    "date": "2025-06-24",
+    "text": "Un sistema operativo administra hardware, procesos, memoria, archivos y dispositivos. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_197",
+    "title": "Python: apunte práctico 187",
+    "category": "Python",
+    "author": "Docencia",
+    "date": "2025-07-25",
+    "text": "Python es un lenguaje interpretado y de propósito general usado en automatización, análisis y desarrollo. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_198",
+    "title": "Docker: apunte práctico 188",
+    "category": "Docker",
+    "author": "Departamento TIC",
+    "date": "2025-08-26",
+    "text": "Docker empaqueta aplicaciones y dependencias en contenedores reproducibles basados en imágenes. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_199",
+    "title": "Seguridad: apunte práctico 189",
+    "category": "Seguridad",
+    "author": "Material de prácticas",
+    "date": "2025-09-27",
+    "text": "La seguridad informática protege confidencialidad, integridad y disponibilidad de la información. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_200",
+    "title": "SQL: apunte práctico 190",
+    "category": "SQL",
+    "author": "Docencia",
+    "date": "2025-10-01",
+    "text": "SQL permite definir, consultar y modificar datos en bases de datos relacionales. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_201",
+    "title": "Aprendizaje automático: apunte práctico 191",
+    "category": "Aprendizaje automático",
+    "author": "Departamento TIC",
+    "date": "2025-11-02",
+    "text": "El aprendizaje automático identifica patrones en datos para realizar predicciones o clasificaciones. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_202",
+    "title": "Procesamiento del lenguaje: apunte práctico 192",
+    "category": "Procesamiento del lenguaje",
+    "author": "Material de prácticas",
+    "date": "2025-12-03",
+    "text": "El procesamiento del lenguaje natural estudia técnicas para analizar y generar lenguaje humano. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_203",
+    "title": "Redes: apunte práctico 193",
+    "category": "Redes",
+    "author": "Docencia",
+    "date": "2025-01-04",
+    "text": "Una red informática conecta dispositivos para intercambiar datos y compartir recursos mediante protocolos. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_204",
+    "title": "Sistemas operativos: apunte práctico 194",
+    "category": "Sistemas operativos",
+    "author": "Departamento TIC",
+    "date": "2025-02-05",
+    "text": "Un sistema operativo administra hardware, procesos, memoria, archivos y dispositivos. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_205",
+    "title": "Python: apunte práctico 195",
+    "category": "Python",
+    "author": "Material de prácticas",
+    "date": "2025-03-06",
+    "text": "Python es un lenguaje interpretado y de propósito general usado en automatización, análisis y desarrollo. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_206",
+    "title": "Docker: apunte práctico 196",
+    "category": "Docker",
+    "author": "Docencia",
+    "date": "2025-04-07",
+    "text": "Docker empaqueta aplicaciones y dependencias en contenedores reproducibles basados en imágenes. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_207",
+    "title": "Seguridad: apunte práctico 197",
+    "category": "Seguridad",
+    "author": "Departamento TIC",
+    "date": "2025-05-08",
+    "text": "La seguridad informática protege confidencialidad, integridad y disponibilidad de la información. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_208",
+    "title": "SQL: apunte práctico 198",
+    "category": "SQL",
+    "author": "Material de prácticas",
+    "date": "2025-06-09",
+    "text": "SQL permite definir, consultar y modificar datos en bases de datos relacionales. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_209",
+    "title": "Aprendizaje automático: apunte práctico 199",
+    "category": "Aprendizaje automático",
+    "author": "Docencia",
+    "date": "2025-07-10",
+    "text": "El aprendizaje automático identifica patrones en datos para realizar predicciones o clasificaciones. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_210",
+    "title": "Procesamiento del lenguaje: apunte práctico 200",
+    "category": "Procesamiento del lenguaje",
+    "author": "Departamento TIC",
+    "date": "2025-08-11",
+    "text": "El procesamiento del lenguaje natural estudia técnicas para analizar y generar lenguaje humano. Conviene explicar el concepto con palabras propias y aplicarlo a un caso práctico. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_211",
+    "title": "Redes: apunte práctico 201",
+    "category": "Redes",
+    "author": "Material de prácticas",
+    "date": "2025-09-12",
+    "text": "Una red informática conecta dispositivos para intercambiar datos y compartir recursos mediante protocolos. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_212",
+    "title": "Sistemas operativos: apunte práctico 202",
+    "category": "Sistemas operativos",
+    "author": "Docencia",
+    "date": "2025-10-13",
+    "text": "Un sistema operativo administra hardware, procesos, memoria, archivos y dispositivos. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_213",
+    "title": "Python: apunte práctico 203",
+    "category": "Python",
+    "author": "Departamento TIC",
+    "date": "2025-11-14",
+    "text": "Python es un lenguaje interpretado y de propósito general usado en automatización, análisis y desarrollo. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_214",
+    "title": "Docker: apunte práctico 204",
+    "category": "Docker",
+    "author": "Material de prácticas",
+    "date": "2025-12-15",
+    "text": "Docker empaqueta aplicaciones y dependencias en contenedores reproducibles basados en imágenes. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_215",
+    "title": "Seguridad: apunte práctico 205",
+    "category": "Seguridad",
+    "author": "Docencia",
+    "date": "2025-01-16",
+    "text": "La seguridad informática protege confidencialidad, integridad y disponibilidad de la información. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_216",
+    "title": "SQL: apunte práctico 206",
+    "category": "SQL",
+    "author": "Departamento TIC",
+    "date": "2025-02-17",
+    "text": "SQL permite definir, consultar y modificar datos en bases de datos relacionales. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_217",
+    "title": "Aprendizaje automático: apunte práctico 207",
+    "category": "Aprendizaje automático",
+    "author": "Material de prácticas",
+    "date": "2025-03-18",
+    "text": "El aprendizaje automático identifica patrones en datos para realizar predicciones o clasificaciones. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_218",
+    "title": "Procesamiento del lenguaje: apunte práctico 208",
+    "category": "Procesamiento del lenguaje",
+    "author": "Docencia",
+    "date": "2025-04-19",
+    "text": "El procesamiento del lenguaje natural estudia técnicas para analizar y generar lenguaje humano. Conviene documentar objetivo, componentes, configuración y una prueba de validación. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_219",
+    "title": "Redes: apunte práctico 209",
+    "category": "Redes",
+    "author": "Departamento TIC",
+    "date": "2025-05-20",
+    "text": "Una red informática conecta dispositivos para intercambiar datos y compartir recursos mediante protocolos. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_220",
+    "title": "Sistemas operativos: apunte práctico 210",
+    "category": "Sistemas operativos",
+    "author": "Material de prácticas",
+    "date": "2025-06-21",
+    "text": "Un sistema operativo administra hardware, procesos, memoria, archivos y dispositivos. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_221",
+    "title": "Python: apunte práctico 211",
+    "category": "Python",
+    "author": "Docencia",
+    "date": "2025-07-22",
+    "text": "Python es un lenguaje interpretado y de propósito general usado en automatización, análisis y desarrollo. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_222",
+    "title": "Docker: apunte práctico 212",
+    "category": "Docker",
+    "author": "Departamento TIC",
+    "date": "2025-08-23",
+    "text": "Docker empaqueta aplicaciones y dependencias en contenedores reproducibles basados en imágenes. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_223",
+    "title": "Seguridad: apunte práctico 213",
+    "category": "Seguridad",
+    "author": "Material de prácticas",
+    "date": "2025-09-24",
+    "text": "La seguridad informática protege confidencialidad, integridad y disponibilidad de la información. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_224",
+    "title": "SQL: apunte práctico 214",
+    "category": "SQL",
+    "author": "Docencia",
+    "date": "2025-10-25",
+    "text": "SQL permite definir, consultar y modificar datos en bases de datos relacionales. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_225",
+    "title": "Aprendizaje automático: apunte práctico 215",
+    "category": "Aprendizaje automático",
+    "author": "Departamento TIC",
+    "date": "2025-11-26",
+    "text": "El aprendizaje automático identifica patrones en datos para realizar predicciones o clasificaciones. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_226",
+    "title": "Procesamiento del lenguaje: apunte práctico 216",
+    "category": "Procesamiento del lenguaje",
+    "author": "Material de prácticas",
+    "date": "2025-12-27",
+    "text": "El procesamiento del lenguaje natural estudia técnicas para analizar y generar lenguaje humano. En una práctica se comprueba con un ejemplo pequeño y modificando un parámetro cada vez. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_227",
+    "title": "Redes: apunte práctico 217",
+    "category": "Redes",
+    "author": "Docencia",
+    "date": "2025-01-01",
+    "text": "Una red informática conecta dispositivos para intercambiar datos y compartir recursos mediante protocolos. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_228",
+    "title": "Sistemas operativos: apunte práctico 218",
+    "category": "Sistemas operativos",
+    "author": "Departamento TIC",
+    "date": "2025-02-02",
+    "text": "Un sistema operativo administra hardware, procesos, memoria, archivos y dispositivos. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_229",
+    "title": "Python: apunte práctico 219",
+    "category": "Python",
+    "author": "Material de prácticas",
+    "date": "2025-03-03",
+    "text": "Python es un lenguaje interpretado y de propósito general usado en automatización, análisis y desarrollo. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_230",
+    "title": "Docker: apunte práctico 220",
+    "category": "Docker",
+    "author": "Docencia",
+    "date": "2025-04-04",
+    "text": "Docker empaqueta aplicaciones y dependencias en contenedores reproducibles basados en imágenes. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_231",
+    "title": "Seguridad: apunte práctico 221",
+    "category": "Seguridad",
+    "author": "Departamento TIC",
+    "date": "2025-05-05",
+    "text": "La seguridad informática protege confidencialidad, integridad y disponibilidad de la información. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_232",
+    "title": "SQL: apunte práctico 222",
+    "category": "SQL",
+    "author": "Material de prácticas",
+    "date": "2025-06-06",
+    "text": "SQL permite definir, consultar y modificar datos en bases de datos relacionales. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_233",
+    "title": "Aprendizaje automático: apunte práctico 223",
+    "category": "Aprendizaje automático",
+    "author": "Docencia",
+    "date": "2025-07-07",
+    "text": "El aprendizaje automático identifica patrones en datos para realizar predicciones o clasificaciones. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_234",
+    "title": "Procesamiento del lenguaje: apunte práctico 224",
+    "category": "Procesamiento del lenguaje",
+    "author": "Departamento TIC",
+    "date": "2025-08-08",
+    "text": "El procesamiento del lenguaje natural estudia técnicas para analizar y generar lenguaje humano. Una ventaja es la reutilización; una limitación posible es la necesidad de conocer dependencias. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_235",
+    "title": "Redes: apunte práctico 225",
+    "category": "Redes",
+    "author": "Material de prácticas",
+    "date": "2025-09-09",
+    "text": "Una red informática conecta dispositivos para intercambiar datos y compartir recursos mediante protocolos. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_236",
+    "title": "Sistemas operativos: apunte práctico 226",
+    "category": "Sistemas operativos",
+    "author": "Docencia",
+    "date": "2025-10-10",
+    "text": "Un sistema operativo administra hardware, procesos, memoria, archivos y dispositivos. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_237",
+    "title": "Python: apunte práctico 227",
+    "category": "Python",
+    "author": "Departamento TIC",
+    "date": "2025-11-11",
+    "text": "Python es un lenguaje interpretado y de propósito general usado en automatización, análisis y desarrollo. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_238",
+    "title": "Docker: apunte práctico 228",
+    "category": "Docker",
+    "author": "Material de prácticas",
+    "date": "2025-12-12",
+    "text": "Docker empaqueta aplicaciones y dependencias en contenedores reproducibles basados en imágenes. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_239",
+    "title": "Seguridad: apunte práctico 229",
+    "category": "Seguridad",
+    "author": "Docencia",
+    "date": "2025-01-13",
+    "text": "La seguridad informática protege confidencialidad, integridad y disponibilidad de la información. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  },
+  {
+    "id": "doc_240",
+    "title": "SQL: apunte práctico 230",
+    "category": "SQL",
+    "author": "Departamento TIC",
+    "date": "2025-02-14",
+    "text": "SQL permite definir, consultar y modificar datos en bases de datos relacionales. En un proyecto real se evalúan rendimiento, seguridad, mantenimiento e integración. Este contenido se relaciona con análisis, implementación, pruebas y documentación informática."
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "FLAT": {
+    "recall_at_5": 0.9,
+    "latencia_media_busqueda_ms": 9.958,
+    "tiempo_creacion_indice_y_carga_segundos": 0.576,
+    "parametros": {}
+  },
+  "HNSW": {
+    "recall_at_5": 0.9,
+    "latencia_media_busqueda_ms": 9.726,
+    "tiempo_creacion_indice_y_carga_segundos": 0.567,
+    "parametros": {
+      "M": 16,
+      "efConstruction": 100
+    }
+  }
+}
