@@ -79,13 +79,6 @@ Los resultados reales se escriben en `resultados/evaluacion.json`, incluyendo ti
 |---|---|---|---|---|---|---|---|---|
 | Milvus Lite | Embebida/local | Apache 2.0 | FLAT, HNSW, IVF_FLAT, IVF_SQ8, HNSW_SQ, AUTOINDEX (según Lite 3.2.2) | Sí, metadatos escalares | Fichero .db | Completar tras ejecutar | Completar tras ejecutar | Prototipos locales y transición a Milvus servidor |
 
-## Guion de demo (4 minutos)
-1. `python src/demo.py --rebuild`: mostrar la carga de 240 documentos.
-2. Consultar “¿Qué es HNSW?” y explicar los resultados semánticos.
-3. Reiniciar sin `--rebuild` para demostrar persistencia.
-4. `python src/demo.py --crud`: demostrar actualización y borrado.
-5. `python src/comparar_indices.py`: enseñar comparación FLAT/HNSW (si ya está ejecutada).
-6. Enseñar JSON de evaluación y comparación.
 
 ## Limitaciones
 Lite está orientado a desarrollo y cargas locales; no sustituye un clúster distribuido. El corpus es sintético y académico. Como ampliación: búsqueda híbrida o RAG con LLM local.
